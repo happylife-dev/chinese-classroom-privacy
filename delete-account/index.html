@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中文小课堂 账号与数据删除</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      line-height: 1.75; color: #333; background: #f5f7fa; padding: 20px;
+    }
+    .container {
+      max-width: 800px; margin: 0 auto; background: #fff; border-radius: 12px;
+      padding: 40px; box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+    nav { text-align: center; margin-bottom: 24px; font-size: 14px; }
+    nav a { color: #236B68; margin: 0 12px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h1 { color: #236B68; font-size: 28px; margin-bottom: 10px; text-align: center; }
+    .last-updated {
+      text-align: center; color: #666; font-size: 14px; margin-bottom: 28px;
+      padding-bottom: 20px; border-bottom: 1px solid #eee;
+    }
+    h2 { color: #1F4B49; font-size: 20px; margin-top: 28px; margin-bottom: 12px; }
+    p { margin-bottom: 14px; }
+    ul { margin-left: 24px; margin-bottom: 14px; }
+    li { margin-bottom: 8px; }
+    .steps { counter-reset: step; list-style: none; margin-left: 0; padding-left: 0; }
+    .steps li { counter-increment: step; margin-bottom: 14px; padding-left: 38px; position: relative; }
+    .steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 26px; height: 26px; border-radius: 50%; background: #236B68; color: #fff;
+      text-align: center; line-height: 26px; font-size: 13px; font-weight: 700;
+    }
+    .contact { background: #f1f6f3; padding: 20px; border-radius: 8px; margin-top: 28px; }
+    .contact h2 { margin-top: 0; }
+    @media (max-width: 600px) { .container { padding: 22px; } h1 { font-size: 24px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="../privacy/">隐私政策</a>
+      <a href="../terms/">使用条款</a>
+      <a href="../delete-account/">账号与数据删除</a>
+      <a href="../support.html">技术支持</a>
+    </nav>
+    <h1>中文小课堂 账号与数据删除</h1>
+    <p class="last-updated">最后更新日期：2026年11月21日</p>
+
+    <p>您可以在应用内自助删除账户，无需发送邮件。本页面说明两种删除方式：</p>
+
+    <h2>方式一：在应用内删除（推荐）</h2>
+    <ol class="steps">
+      <li>打开中文小课堂，点击底部「我的」标签。</li>
+      <li>在「数据」分区点击「删除账户」。</li>
+      <li>在确认弹窗中点击「删除」。</li>
+      <li>应用会请求服务端删除与您的匿名标识 / Apple 账号关联的权益数据，并清除本机的用户标识、访问令牌、学习进度与 AI 生成记录。</li>
+      <li>删除完成后，本应用会重新生成一个新的匿名标识，您将回到未订阅状态；已购买的 App Store 订阅不受影响，如需退款请通过 App Store 申请。</li>
+    </ol>
+
+    <h2>方式二：发送邮件联系我们</h2>
+    <p>若您无法使用应用内入口，可发送邮件至 <strong>doranetcn@gmail.com</strong>，主题写明「删除账号」，并在邮件中提供您的 Apple 账号标识（如已登录）或本机匿名用户标识。我们将在收到请求后 30 天内删除您的服务端数据并回复确认。</p>
+
+    <h2>删除后会被移除的数据</h2>
+    <ul>
+      <li>服务端：与您的账号关联的试用起点、订阅到期时间、调用计数记录与启动事件记录。</li>
+      <li>本机：学习进度、连续学习天数、每日目标、AI 生成的故事与课程历史、用户标识、访问令牌、Apple 账号标识。</li>
+      <li>本应用不保存您的支付卡号等支付信息，相关数据由 Apple 管理。</li>
+    </ul>
+
+    <h2>清除本机学习数据（保留订阅）</h2>
+    <p>若您只想清除学习进度而保留订阅，请在「我的 → 数据 → 清除本机学习数据」中操作。该操作不会影响订阅状态。</p>
+
+    <h2>卸载应用</h2>
+    <p>卸载本应用会删除全部本机数据。若您希望同时删除服务端数据，请先按方式一删除账户。</p>
+
+    <div class="contact">
+      <h2>联系我们</h2>
+      <p>邮箱：doranetcn@gmail.com</p>
+    </div>
+  </div>
+</body>
+</html>
